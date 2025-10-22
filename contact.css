@@ -1,0 +1,251 @@
+/* ===========================
+   Contact Section - 3D Animated
+   =========================== */
+
+.contact-section {
+  background: linear-gradient(135deg, #f8fbfe 0%, #ffffff 100%);
+  position: relative;
+  overflow: hidden;
+}
+a, button {
+  cursor: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 32 32'%3E%3Cpath d='M12 2c1 0 2 .9 2 2v8h1V4c0-1.1.9-2 2-2s2 .9 2 2v10h1V6c0-1.1.9-2 2-2s2 .9 2 2v12h1v-7c0-1.1.9-2 2-2s2 .9 2 2v12c0 5-3 9-9 9h-5c-5 0-9-4-9-9V14c0-1.1.9-2 2-2s2 .9 2 2v4h1V4c0-1.1.9-2 2-2z' fill='black'/%3E%3C/svg%3E") 6 2, pointer;
+}
+
+.contact-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 70%, rgba(142, 227, 207, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 30%, rgba(11, 79, 108, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-lg);
+  margin-top: var(--space-xl);
+}
+
+.contact-card {
+  background: var(--gradient-card);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  padding: var(--space-xl);
+  text-align: center;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(11, 79, 108, 0.1);
+  transform-style: preserve-3d;
+  transition: all var(--transition-smooth);
+  overflow: hidden;
+}
+
+/* 3D Hover Effect */
+.contact-card:hover {
+  transform: perspective(1000px) rotateY(5deg) rotateX(5deg) translateY(-10px);
+  box-shadow: 0 20px 50px rgba(11, 79, 108, 0.2);
+}
+
+/* Floating 3D Sphere */
+.icon-sphere {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--space-md);
+  background: var(--gradient-primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  box-shadow: 
+    0 10px 30px rgba(11, 79, 108, 0.3),
+    inset 0 -5px 15px rgba(255, 255, 255, 0.3);
+  transform-style: preserve-3d;
+  animation: sphereFloat 6s ease-in-out infinite;
+  position: relative;
+}
+
+.icon-sphere::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.8) 0%, transparent 50%);
+  transform: translateZ(10px);
+}
+
+@keyframes sphereFloat {
+  0%, 100% { 
+    transform: translateY(0) rotateY(0);
+  }
+  50% { 
+    transform: translateY(-15px) rotateY(20deg);
+  }
+}
+
+.contact-card h3 {
+  font-size: 1.5rem;
+  margin: 0 0 var(--space-md);
+  color: var(--primary);
+  position: relative;
+  display: inline-block;
+}
+
+.contact-card h3::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: var(--accent-2);
+  border-radius: 3px;
+  transition: all var(--transition-fast);
+}
+
+.contact-card:hover h3::after {
+  width: 100%;
+  background: var(--gradient-primary);
+}
+
+.contact-card p {
+  color: var(--muted);
+  line-height: 1.7;
+  margin: var(--space-sm) 0 0;
+}
+
+.contact-card a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  position: relative;
+}
+
+.contact-card a:hover {
+  color: var(--accent-1);
+}
+
+.contact-card a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--accent-1);
+  transition: all var(--transition-fast);
+}
+
+.contact-card a:hover::after {
+  width: 100%;
+}
+
+/* 3D Floating Elements Background */
+.contact-bg-elements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.contact-bg-element {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: rgba(142, 227, 207, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+  transform-style: preserve-3d;
+  animation: floatElement 15s infinite linear;
+}
+
+.contact-bg-element:nth-child(1) {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+  background: rgba(11, 79, 108, 0.08);
+  transform: rotate(45deg);
+}
+
+.contact-bg-element:nth-child(2) {
+  top: 60%;
+  right: 15%;
+  animation-delay: 2s;
+  background: rgba(0, 181, 173, 0.08);
+  transform: rotate(15deg);
+}
+
+.contact-bg-element:nth-child(3) {
+  bottom: 10%;
+  left: 20%;
+  animation-delay: 4s;
+  background: rgba(142, 227, 207, 0.08);
+  transform: rotate(30deg);
+}
+
+@keyframes floatElement {
+  0%, 100% { 
+    transform: translateY(0) rotate(0) translateZ(0);
+  }
+  25% { 
+    transform: translateY(-20px) rotate(5deg) translateZ(10px);
+  }
+  50% { 
+    transform: translateY(0) rotate(10deg) translateZ(0);
+  }
+  75% { 
+    transform: translateY(20px) rotate(5deg) translateZ(-10px);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+  
+  .contact-card {
+    padding: var(--space-lg);
+  }
+  
+  .icon-sphere {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-card {
+    padding: var(--space-md);
+  }
+  
+  .contact-card h3 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .icon-sphere,
+  .contact-card,
+  .contact-bg-element {
+    animation: none !important;
+    transition: none !important;
+  }
+  
+  .contact-card:hover {
+    transform: none;
+  }
+}
