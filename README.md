@@ -1,10 +1,10 @@
 
-🌐 ITech-System
+ITech-System
 
 A Responsive Service-Based Company Website
 Built using HTML, CSS, and JavaScript to showcase IT services and company details with a modern, user-friendly interface.
 
-💻 Tech Stack
+Tech Stack
 
 HTML5 – Structure and content
 
@@ -12,21 +12,21 @@ CSS3 – Styling and responsive layouts
 
 JavaScript (ES6) – Dynamic interactions and animations
 
-✨ Features
+Features
 
-🏢 Company Overview – Clean landing page introducing ITech-System
+ Company Overview – Clean landing page introducing ITech-System
 
-💼 Our Services – Displays all IT services with interactive cards
+ Our Services – Displays all IT services with interactive cards
 
-📞 Contact Form – Functional form for user inquiries (email integration optional)
+ Contact Form – Functional form for user inquiries (email integration optional)
 
-🌗 Responsive Design – Optimized for desktop, tablet, and mobile devices
+ Responsive Design – Optimized for desktop, tablet, and mobile devices
 
-🔗 Smooth Navigation – Built with JavaScript scroll and section highlighting
+ Smooth Navigation – Built with JavaScript scroll and section highlighting
 
-🎨 Modern UI/UX – Styled with light purple and white color combinations for a professional look
+ Modern UI/UX – Styled with light purple and white color combinations for a professional look
 
-⚙️ Installation & Setup
+ Installation & Setup
 
 Clone or download the project files
 
@@ -45,19 +45,19 @@ index.html
 
 No server setup or database is required — it’s a fully static website.
 
-👨‍💻 Developer
+ Developer
 
 Developed by: Vetrivel Mani T
-📧 Email: tvetrivelmani@gmail.com
+ Email: tvetrivelmani@gmail.com
 
-🌐 Portfolio: https://vetrivel-mani-t-portfolio-com.vercel.app/
+ Portfolio: https://vetrivel-mani-t-portfolio-com.vercel.app/
 
-📞 Phone: +91 70947 77346
+ Phone: +91 70947 77346
 
-🧾 License
+ License
 
 This project is licensed under the MIT License – you are free to use, modify, and distribute it with attribution.
 
-⭐ Acknowledgments
+** Acknowledgments**
 
 Special thanks to all open-source resources and tools that inspired the design and functionality of ITech-System.
